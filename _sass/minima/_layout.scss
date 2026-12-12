@@ -145,6 +145,10 @@
 }
 
 .footer-col-3 {
+  @media screen and (min-width: $on-palm + 1px) {
+    text-align: right;
+  }
+
   width: -webkit-calc(45% - (#{$spacing-unit} / 2));
   width:         calc(45% - (#{$spacing-unit} / 2));
 }
