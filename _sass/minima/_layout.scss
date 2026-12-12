@@ -138,6 +138,21 @@
   margin-right: auto;
 }
 
+.site-footer .social-media-list {
+  display: flex;
+  column-gap: 20px;
+
+  li + li { padding-top: 0; }
+  a { white-space: nowrap; }
+}
+
+@media screen and (max-width: 460px) {
+  .site-footer .social-media-list {
+    .username { display: none; }
+    .svg-icon { padding-right: 0; vertical-align: middle; }
+  }
+}
+
 @media screen and (max-width: 360px) {
   .footer-col-wrapper {
     column-gap: 10px;
