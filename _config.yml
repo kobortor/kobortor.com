@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Joey Yu
+title: joeyyu.ai
 email: hello@joeyyu.ai
 author: Joey Yu
 description: Home Page
