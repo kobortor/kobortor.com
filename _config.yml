@@ -18,8 +18,8 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: algodev.nyc
-email: firstnamelastname@cmu.edu
+title: Joey Yu
+email: hello@joeyyu.ai
 author: Joey Yu
 description: Home Page
 baseurl: "" # the subpath of your site, e.g. /blog
